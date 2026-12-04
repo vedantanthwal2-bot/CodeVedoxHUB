@@ -271,7 +271,7 @@ task.spawn(function()
     local ControlButton = Instance.new("ImageButton")
     ControlButton.Size = UDim2.new(0, 40, 0, 40)
     ControlButton.Position = UDim2.new(0.10, -70, 0.22, -25)
-    ControlButton.Image = "rbxassetid://116498441103707"
+    ControlButton.Image = "rbxassetid://127010512322594"
     ControlButton.BackgroundColor3 = Color3.fromRGB(35,35,35)
     ControlButton.Parent = ScreenGui
 
@@ -12937,7 +12937,7 @@ end
 
 local function saveAutoLoadState(enabled)
     pcall(function()
-        if not isfolder("CodeVedoxHUB") then makefolder("EltonsHub") end
+        if not isfolder("CodeVedoxHUB") then makefolder("CodeVedoxHUB") end
         if not isfolder("CodeVedoxHUB/Saves") then makefolder("CodeVedoxHUB/Saves") end
         if not isfolder(AutoLoadFolder) then makefolder(AutoLoadFolder) end
         writefile(AutoLoadStatePath, enabled and "true" or "false")
@@ -12954,7 +12954,7 @@ local function registerAutoLoadQueue()
                 and string.lower((readfile(path):match("^%s*(.-)%s*$") or "")) == "true"
         end)
         if enabled then
-            loadstring(game:HttpGet("https://lua-guard.xyz/api/raw/66d8d3f046a93ff0adb1bb3543a7c290"))()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/vedantanthwal2-bot/CodeVedoxHUB/refs/heads/main/Ubg.lua"))()
         end
     ]])
     QueueRegistered = true
