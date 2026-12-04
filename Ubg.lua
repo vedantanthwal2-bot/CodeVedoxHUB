@@ -13086,18 +13086,18 @@ local CreditsGroup = TabPages.Credits:AddGroupbox({
     PopOut = false
 })
 
-CreditsGroup:AddLabel("Made by Vedant Anthwal")
-CreditsGroup:AddLabel("YouTube: @CodeVedox_YT")
-CreditsGroup:AddLabel("UI Library: Obsidian")
-
 CreditsGroup:AddLabel([[
-This script is developed by Vedant Anthwal,
-who also has a YouTube channel named
-@CodeVedox_YT.
+Made by: Vedant Anthwal
+
+YouTube: @CodeVedox_YT
+
+Hub Name: CodeVedoxHub
+
+UI Library: Obsidian
 
 Unauthorized reverse engineering or
 reuploading without proper credit is not
 permitted. Unauthorized copies may be reported.
 
 © 2026 Vedant Anthwal. All rights reserved.
-]])
+]], true)
