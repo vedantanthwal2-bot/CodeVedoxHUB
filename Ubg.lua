@@ -268,12 +268,19 @@ task.spawn(function()
     ScreenGui.Parent = PlayerGui
     Library.ControlButtonGui = ScreenGui
 
-    local ControlButton = Instance.new("ImageButton")
-    ControlButton.Size = UDim2.new(0, 40, 0, 40)
-    ControlButton.Position = UDim2.new(0.10, -70, 0.22, -25)
-    ControlButton.Image = "rbxassetid://127010512322594"
-    ControlButton.BackgroundColor3 = Color3.fromRGB(35,35,35)
-    ControlButton.Parent = ScreenGui
+local ControlButton = Instance.new("ImageButton")
+ControlButton.Name = "CodeVedoxButton"
+ControlButton.Size = UDim2.new(0, 50, 0, 50)
+ControlButton.Position = UDim2.new(0.10, -70, 0.22, -25)
+
+ControlButton.BackgroundTransparency = 1
+ControlButton.Image = "rbxassetid://127010512322594"
+ControlButton.ImageTransparency = 0
+ControlButton.ScaleType = Enum.ScaleType.Fit
+
+ControlButton.Visible = true
+ControlButton.Active = true
+ControlButton.Parent = ScreenGui
 
     local corner = Instance.new("UICorner")
     corner.CornerRadius = UDim.new(1,0)
