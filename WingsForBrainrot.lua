@@ -22,7 +22,7 @@ local WindUI = loadstring(game:HttpGet(
 ))()
 
 local Window = WindUI:CreateWindow({
-    Title = "CodeVedoxHUB",
+    Title = "Voidware Hub",
     Icon = "map",
     Author = "Wings For Brainrots",
     Folder = "WingsForBrainRots",
