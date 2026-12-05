@@ -139,7 +139,7 @@ do
 				TextLabel.AnchorPoint = Vector2.new(0.5, 0)
 				TextLabel.Position = UDim2.new(0.5, 0, 0.7, 0)
 				TextLabel.BackgroundTransparency = 1
-				TextLabel.Text = "💬 discord.gg/voidware\n🌐 vapevoidware.xyz"
+				TextLabel.Text = ""
 				TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
 				TextLabel.TextTransparency = 1
 				TextLabel.TextSize = 26
